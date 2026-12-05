@@ -1,0 +1,7 @@
+{
+  "name": "Desktop Type to Search",
+  "description": "Start typing directly on an empty desktop workspace to open the Activities Overview and search.",
+  "uuid": "type-to-search@local",
+  "shell-version": ["47", "48", "49", "50", "51"],
+  "version": 1
+}
