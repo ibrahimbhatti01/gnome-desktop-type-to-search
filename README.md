@@ -9,3 +9,4 @@ Start typing directly on an empty GNOME desktop workspace (when no window is foc
    ```bash
    gnome-extensions enable type-to-search@local
    ```
+
